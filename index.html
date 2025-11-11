@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My landing page</title>
+  <link rel="shortcut icon" href="data:image/x-icon;" type="image/x-icon">
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="hero">
+    <!-- TODO: substitua o background no CSS (.hero) por sua imagem ou deixe a cor sólida -->
+    <div class="container hero-content">
+      <h1>Le Wagon brings tech skills to creative people!</h1>
+      <p>Change your life and learn to code at one of our campuses around the world.</p>
+      <a class="btn btn-primary" href="#cta">Apply now!</a>
+    </div>
+  </section>
+
+  <!-- code a "How it works" section -->
+
+<section id="how" class="how">
+    <div class="container">
+      <h2>How it works</h2>
+
+
+      <div class="cards">
+        <article class="card">
+          <!-- TODO: preencha o caminho da sua imagem -->
+          <img class="card-img" src="images/apply.svg" alt="Passo 1 - ilustração"><!-- ex: src="css/images/step1.svg" -->
+          <h3>Apply</h3>
+          <p>First apply to one of our campuses around the world.</p>
+
+        </article>
+
+        <article class="card">
+          <!-- TODO: preencha o caminho da sua imagem -->
+          <img class="card-img" src="images/learn.svg" alt="Passo 2 - ilustração"><!-- ex: src="css/images/step2.svg" -->
+          <h3>Learn to code</h3>
+          <p>Learn Ruby on Rails, Javascript, SQL & much more!</p>
+        </article>
+
+        <article class="card">
+          <!-- TODO: preencha o caminho da sua imagem -->
+          <img class="card-img" src="images/product.svg" alt="Passo 3 - ilustração"><!-- ex: src="css/images/step3.svg" -->
+          <h3>Build products</h3>
+          <p>Finally you will be able to bring your ideas to life.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+   <section id="cta" class="cta">
+    <div class="container cta-inner">
+      <div class="cta-texts">
+        <h2>Ready to change your future?</h2>
+        <p>Learn more about us</p>
+        <a class="btn btn-light" href="#">Start Now!</a>
+      </div>
+
+      <!-- TODO: preencha o caminho da sua imagem -->
+
+
+    </div>
+  </section>
+
+  <!-- code a footer -->
+
+ <footer class="footer">
+  <ul>
+    <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+    <li><a href="#"><i class="fa-brands fa-github"></i></a></li>
+    <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+  </ul>
+  <p>This website was coded with <i class="fas fa-heart"></i> at Le Wagon.</p>
+  <p>© <span id="year"></span> YourBrand — All rights reserved.</p>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</footer>
+
+</body>
+</html>
